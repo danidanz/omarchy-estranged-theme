@@ -1,26 +1,24 @@
 # Estranged for Omarchy
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/estranged)
+
 A cold, dark, alienated theme inspired by the mood of Guns N' Roses' "Estranged" and the imagery of its 1993 video: a night ocean, dolphins under a storm, an abandoned tanker in fog, rain on a window, and a lone guitarist rising out of the sea. Deep ocean blues and steel grays with pale, cold highlights and a muted steel-blue accent. It has five original wallpapers, and each one has a silent intro that settles into the desktop image.
 
 ![Shoreline, Dolphins, Tanker, Rain Window, Rising Solo](screenshots/gallery.webp)
 
 ## Install
 
-From a git repository (once the theme is published as `omarchy-estranged-theme`):
-
 ```sh
-omarchy theme install https://github.com/<you>/omarchy-estranged-theme.git
+omarchy theme install https://github.com/danidanz/omarchy-estranged-theme
 ```
 
-From the release tarball, without a git repository:
+Or open Super + Space → Install → Style → Theme and paste the address.
 
-```sh
-mkdir -p ~/.config/omarchy/themes
-tar -xzf estranged-theme.tar.gz -C ~/.config/omarchy/themes
-omarchy theme set estranged
-```
+To apply the theme, run `omarchy theme set estranged` (or pick it in Super + Ctrl + T).
 
-To apply this theme again, run `omarchy theme set estranged`.
+To update it later, run `omarchy theme update`.
+
+To remove it, run `omarchy theme remove estranged` after switching to another theme.
 
 To select the next wallpaper, run `omarchy theme bg next`.
 
@@ -43,3 +41,7 @@ The artwork is original and AI-generated. It is inspired by the song's mood and 
 ## Preview
 
 [![Estranged with terminal and system monitor windows on the Rising Solo wallpaper](preview.png)](preview.png)
+
+## License
+
+[MIT](LICENSE)
